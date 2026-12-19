@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>MELT — Luxury Ice Cream</title>
+    <meta name="description" content="MELT — sorvete de luxo. Role e veja o sundae se montar de verdade: a calda escorre, os morangos caem, o caramelo gira, o chantilly pousa." />
+    <style>
+      @font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-display:swap;src:url('assets/fonts/cormorant-garamond-italic-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-display:swap;src:url('assets/fonts/cormorant-garamond-italic-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-display:swap;src:url('assets/fonts/cormorant-garamond-italic-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-display:swap;src:url('assets/fonts/cormorant-garamond-italic-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url('assets/fonts/cormorant-garamond-normal-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url('assets/fonts/cormorant-garamond-normal-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url('assets/fonts/cormorant-garamond-normal-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url('assets/fonts/cormorant-garamond-normal-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:300;font-display:swap;src:url('assets/fonts/outfit-normal-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:300;font-display:swap;src:url('assets/fonts/outfit-normal-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/outfit-normal-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/outfit-normal-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:500;font-display:swap;src:url('assets/fonts/outfit-normal-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:500;font-display:swap;src:url('assets/fonts/outfit-normal-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:600;font-display:swap;src:url('assets/fonts/outfit-normal-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:600;font-display:swap;src:url('assets/fonts/outfit-normal-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+    </style>
+    <link rel="preload" as="image" href="assets/frames/a/001.webp" fetchpriority="high" />
+    <style>
+      :root{
+        --cocoa:#3a1d0d;
+        --cocoa-deep:#2a1408;
+        --cream:#f7ead6;
+        --cream-dim:rgba(247,234,214,.78);
+        --caramel:#e3a75c;
+        --line:rgba(247,234,214,.28);
+        --bottom-pad:max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      *{box-sizing:border-box}
+      html{scroll-behavior:smooth}
+      body{
+        margin:0;background:var(--cocoa);color:var(--cream);
+        font-family:"Outfit",system-ui,sans-serif;
+        -webkit-font-smoothing:antialiased;overflow-x:hidden;
+      }
+      button{font:inherit;cursor:pointer;min-height:2.75rem}
+      ::selection{background:var(--caramel);color:var(--cocoa-deep)}
+
+      /* ---------- uma cena só, filmada, controlada pela rolagem ---------- */
+      .track{height:900vh;position:relative}
+      .stage{
+        position:sticky;top:0;height:100svh;min-height:560px;
+        overflow:hidden;isolation:isolate;
+        background:radial-gradient(120% 90% at 50% 42%, #5a3016 0%, var(--cocoa) 55%, var(--cocoa-deep) 100%);
+      }
+      .frame{position:absolute;inset:0;overflow:hidden}
+      .poster{
+        position:absolute;inset:0;width:100%;height:100%;
+        object-fit:cover;object-position:50% 50%;
+        pointer-events:none;user-select:none;
+      }
+      #scene{
+        position:absolute;inset:0;width:100%;height:100%;display:block;
+        pointer-events:none;
+      }
+      .shade{
+        position:absolute;inset:0;z-index:5;pointer-events:none;
+        background:
+          linear-gradient(0deg, rgba(42,20,8,.62) 0%, transparent 30%),
+          linear-gradient(180deg, rgba(42,20,8,.42) 0%, transparent 16%),
+          radial-gradient(120% 95% at 50% 46%, transparent 58%, rgba(30,14,4,.5) 100%);
+      }
+
+      .topbar{
+        position:absolute;z-index:10;top:0;left:0;right:0;
+        display:flex;align-items:flex-start;justify-content:space-between;gap:1.5rem;
+        padding:clamp(1.1rem,3vw,1.8rem) clamp(1.25rem,5vw,4rem);
+      }
+      .brand{line-height:1}
+      .brand .name{
+        font-family:"Cormorant Garamond",serif;font-weight:600;
+        font-size:clamp(1.7rem,3vw,2.3rem);letter-spacing:.34em;
+      }
+      .brand .tag{
+        margin-top:.45rem;font-size:.62rem;letter-spacing:.52em;
+        text-transform:uppercase;color:var(--cream-dim);
+      }
+      .topnav{
+        display:flex;align-items:center;gap:clamp(1rem,3vw,2.4rem);
+        font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;padding-top:.55rem;
+      }
+      .topnav button{
+        background:none;border:0;color:var(--cream-dim);padding:0;min-height:2.75rem;
+        letter-spacing:.3em;text-transform:uppercase;font-size:.72rem;transition:color .25s ease;
+      }
+      .topnav button:hover{color:var(--cream)}
+      .topnav .count{color:var(--caramel);font-variant-numeric:tabular-nums;letter-spacing:.24em}
+
+      .chapters{
+        position:absolute;z-index:8;
+        left:clamp(1.25rem,5vw,4rem);
+        bottom:calc(clamp(3.4rem,8vh,5.5rem) + var(--bottom-pad));
+        width:min(34vw,400px);height:0;
+      }
+      .chapter{
+        position:absolute;left:0;bottom:0;width:100%;
+        opacity:0;pointer-events:none;will-change:transform,opacity;
+        text-shadow:0 2px 26px rgba(30,14,4,.75);
+      }
+      .chapter .no{
+        font-size:.7rem;letter-spacing:.4em;color:var(--caramel);
+        text-transform:uppercase;margin:0 0 .8rem;white-space:nowrap;
+      }
+      .chapter h1,.chapter h2{
+        font-family:"Cormorant Garamond",serif;font-weight:600;
+        font-size:clamp(2.4rem,4.4vw,3.9rem);line-height:1.02;margin:0 0 .8rem;
+      }
+      .chapter h1 em,.chapter h2 em{font-style:italic;color:var(--caramel)}
+      .chapter p{
+        font-size:clamp(.95rem,1.2vw,1.05rem);font-weight:300;line-height:1.6;
+        color:var(--cream-dim);margin:0;max-width:34ch;
+      }
+      .chapter .price{
+        margin-top:1.1rem;font-size:.9rem;letter-spacing:.22em;text-transform:uppercase;color:var(--cream);
+      }
+      .chapter .price b{color:var(--caramel);font-weight:600}
+      .cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+      .btn{
+        border-radius:999px;padding:.8rem 1.6rem;border:1px solid transparent;
+        font-size:.9rem;font-weight:500;letter-spacing:.08em;
+        transition:transform .25s ease,background .25s ease,border-color .25s ease;
+      }
+      .btn-solid{background:var(--caramel);color:#33190a}
+      .btn-solid:hover{background:#f0bc7c;transform:translateY(-2px)}
+      .btn-ghost{background:rgba(42,20,8,.35);color:var(--cream);border-color:var(--line);backdrop-filter:blur(4px)}
+      .btn-ghost:hover{border-color:var(--cream);transform:translateY(-2px)}
+
+      .rail{
+        position:absolute;z-index:9;right:clamp(.7rem,2.2vw,1.8rem);top:50%;
+        transform:translateY(-50%);
+        display:flex;flex-direction:column;align-items:center;gap:.55rem;
+      }
+      .rail .trackline{position:absolute;top:14px;bottom:14px;width:1px;background:rgba(247,234,214,.3)}
+      .rail .fill{position:absolute;top:14px;width:1px;background:var(--caramel);height:0}
+      .dot{
+        position:relative;z-index:1;width:36px;height:36px;min-height:36px;
+        border:0;background:transparent;display:grid;place-items:center;padding:0;
+      }
+      .dot i{
+        width:7px;height:7px;border-radius:50%;display:block;
+        background:rgba(247,234,214,.45);transition:all .3s ease;
+        box-shadow:0 0 0 3px rgba(42,20,8,.25);
+      }
+      .dot.active i{background:var(--caramel);transform:scale(1.7)}
+
+      .scroll-hint{
+        position:absolute;z-index:9;left:50%;
+        bottom:calc(1.4rem + var(--bottom-pad));
+        transform:translateX(-50%);text-align:center;
+        font-size:.7rem;letter-spacing:.42em;text-transform:uppercase;color:var(--cream);
+        text-shadow:0 1px 14px rgba(30,14,4,.8);
+        transition:opacity .4s ease;pointer-events:none;white-space:nowrap;
+      }
+      .scroll-hint::after{
+        content:"";display:block;width:1px;height:38px;margin:.65rem auto 0;
+        background:linear-gradient(var(--caramel),transparent);
+        animation:drip 2.2s ease-in-out infinite;transform-origin:top;
+      }
+      @keyframes drip{0%,100%{transform:scaleY(.35);opacity:.4}50%{transform:scaleY(1);opacity:1}}
+
+      .progress{
+        position:absolute;z-index:9;left:0;right:0;bottom:0;height:2px;
+        background:rgba(247,234,214,.16);pointer-events:none;
+      }
+      .progress .fill{height:100%;width:0;background:var(--caramel)}
+
+      /* ---------- vitrine em creme ---------- */
+      .vitrine{
+        position:relative;background:#f3e7d3;color:#33190a;
+        padding:clamp(4.5rem,10vw,7.5rem) clamp(1.25rem,6vw,6rem) calc(4rem + var(--bottom-pad));
+      }
+      .vitrine-head{max-width:720px;margin-bottom:3rem}
+      .vitrine-head .no{font-size:.74rem;letter-spacing:.46em;color:#a96a24;text-transform:uppercase;margin:0 0 1rem}
+      .vitrine-head h2{
+        font-family:"Cormorant Garamond",serif;font-weight:600;
+        font-size:clamp(2.8rem,5.5vw,4.6rem);line-height:1;margin:0 0 1rem;
+      }
+      .vitrine-head h2 em{font-style:italic;color:#a96a24}
+      .vitrine-head p{color:rgba(51,25,10,.72);font-weight:300;line-height:1.65;margin:0;max-width:52ch}
+      .flavors{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;max-width:1180px}
+      .flavor{
+        text-align:left;border:1px solid rgba(51,25,10,.16);border-radius:22px;
+        background:#fbf4e6;color:#33190a;padding:1rem 1rem 1.5rem;min-height:0;overflow:hidden;
+        transition:border-color .3s ease,transform .3s ease,box-shadow .3s ease;
+      }
+      .flavor:hover{transform:translateY(-4px);border-color:rgba(169,106,36,.6);box-shadow:0 18px 40px rgba(51,25,10,.14)}
+      .flavor[aria-pressed="true"]{border-color:#a96a24;box-shadow:0 18px 40px rgba(51,25,10,.16)}
+      .flavor .photo{display:block;height:230px;border-radius:14px;overflow:hidden;margin-bottom:1.1rem;background:var(--cocoa)}
+      .flavor .photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+      .flavor:hover .photo img{transform:scale(1.07)}
+      .flavor h3{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:1.9rem;margin:.2rem .6rem .45rem}
+      .flavor .notes{color:rgba(51,25,10,.7);font-weight:300;font-size:.94rem;line-height:1.55;margin:0 .6rem 1.1rem;min-height:2.9em}
+      .flavor .row{
+        display:flex;justify-content:space-between;align-items:center;
+        border-top:1px solid rgba(51,25,10,.12);padding:1rem .6rem 0;
+        font-size:.86rem;letter-spacing:.14em;text-transform:uppercase;
+      }
+      .flavor .row .pick{color:#a96a24;font-weight:500}
+      .flavor[aria-pressed="true"] .pick::before{content:"● ";font-size:.65em;vertical-align:2px}
+
+      .order{
+        max-width:1180px;margin-top:1.2rem;
+        border:1px solid rgba(51,25,10,.16);border-radius:22px;
+        padding:1.5rem clamp(1.2rem,3vw,2rem);
+        display:flex;flex-wrap:wrap;align-items:center;gap:1.2rem 2.2rem;
+        background:#fbf4e6;
+      }
+      .order .what{font-size:1.02rem}
+      .order .what small{display:block;color:rgba(51,25,10,.65);font-weight:300;margin-top:.2rem}
+      .qty{display:flex;align-items:center;gap:.9rem;margin-left:auto}
+      .qty button{
+        width:44px;height:44px;border-radius:50%;border:1px solid rgba(51,25,10,.3);
+        background:transparent;color:#33190a;font-size:1.25rem;line-height:1;
+        display:grid;place-items:center;transition:border-color .25s ease;
+      }
+      .qty button:hover{border-color:#a96a24}
+      .qty output{font-size:1.15rem;min-width:1.6ch;text-align:center;font-variant-numeric:tabular-nums}
+      .order .total{font-size:1.3rem;font-variant-numeric:tabular-nums}
+      .order .total small{display:block;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:rgba(51,25,10,.6)}
+      .order .btn-solid{background:#33190a;color:var(--cream)}
+      .order .btn-solid:hover{background:#4a2410}
+      .order .feedback{flex-basis:100%;color:#a96a24;font-size:.92rem;min-height:1.2em;margin:0}
+      footer{
+        max-width:1180px;margin-top:4rem;padding-top:1.6rem;
+        border-top:1px solid rgba(51,25,10,.14);
+        display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between;
+        font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;color:rgba(51,25,10,.62);
+      }
+      footer b{color:#33190a;font-weight:600;font-family:"Cormorant Garamond",serif;font-size:1rem;letter-spacing:.34em}
+
+      @media (max-width:860px){
+        .track{height:820vh}
+        .shade{background:linear-gradient(0deg, rgba(42,20,8,.9) 0%, rgba(42,20,8,.45) 36%, transparent 56%)}
+        .chapters{
+          left:1.4rem;right:3.4rem;width:auto;
+          bottom:calc(4.6rem + var(--bottom-pad));
+        }
+        .chapter .no{font-size:.64rem;letter-spacing:.3em;margin-bottom:.55rem}
+        .chapter h1,.chapter h2{font-size:clamp(2.3rem,10.5vw,3.2rem);margin-bottom:.6rem}
+        .chapter p{font-size:.96rem;max-width:32ch}
+        .cta-row{margin-top:1.1rem}
+        .topnav button{display:none}
+        .rail{right:.35rem}
+        .scroll-hint{bottom:calc(.9rem + var(--bottom-pad))}
+        .scroll-hint::after{height:26px}
+        .flavors{grid-template-columns:1fr}
+        .flavor .notes{min-height:0}
+        .flavor .photo{height:250px}
+        .qty{margin-left:0}
+      }
+      @media (orientation:portrait){
+        .poster{
+          inset:auto;left:50%;top:40%;width:180%;height:auto;
+          transform:translate(-50%,-50%);
+          -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 20%,#000 80%,transparent 100%);
+          mask-image:linear-gradient(180deg,transparent 0,#000 20%,#000 80%,transparent 100%);
+        }
+      }
+      @media (prefers-reduced-motion:reduce){
+        html{scroll-behavior:auto}
+        .scroll-hint::after{animation:none}
+        .btn,.flavor,.flavor .photo img{transition:none}
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ============ A MONTAGEM, FILMADA E CONTROLADA PELA ROLAGEM ============ -->
+    <div class="track" id="track">
+      <section class="stage" id="stage" aria-label="Montagem do sundae MELT controlada pela rolagem">
+        <div class="frame" aria-hidden="true">
+          <img class="poster" id="poster" src="assets/frames/a/001.webp" alt="" fetchpriority="high" />
+          <canvas id="scene"></canvas>
+          <div class="shade"></div>
+        </div>
+
+        <header class="topbar">
+          <div class="brand">
+            <div class="name">MELT</div>
+            <div class="tag">Luxury Ice Cream</div>
+          </div>
+          <nav class="topnav" aria-label="Navegação">
+            <button type="button" id="navFlavors">Sabores</button>
+            <button type="button" id="navOrder">Pedir</button>
+            <span class="count" id="railCount" aria-hidden="true">01 / 06</span>
+          </nav>
+        </header>
+
+        <div class="chapters" id="chapters">
+          <article class="chapter">
+            <p class="no">01 — Baunilha</p>
+            <h1>Uma bola.<br /><em>Nada mais.</em></h1>
+            <p>Baunilha de verdade, batida devagar, flutuando no ponto exato entre o creme e o derretimento. Role — e monte o seu sundae.</p>
+          </article>
+          <article class="chapter">
+            <p class="no">02 — Chocolate belga</p>
+            <h2>O chocolate<br /><em>escorre.</em></h2>
+            <p>O fio desce, a calda morna se espalha e os pingos se alongam pelas laterais da bola, no ritmo da sua rolagem. Volte — e ela sobe de volta.</p>
+          </article>
+          <article class="chapter">
+            <p class="no">03 — Morangos</p>
+            <h2>Morangos<br /><em>caindo.</em></h2>
+            <p>Caem de cima girando, cada um no seu tempo: uns perto da câmera, desfocados; outros ao fundo, nítidos, pousando ao redor da bola.</p>
+          </article>
+          <article class="chapter">
+            <p class="no">04 — Caramelo</p>
+            <h2>Um giro de<br /><em>caramelo.</em></h2>
+            <p>Fitas douradas de caramelo salgado espiralam ao redor da bola, com gotas suspensas no ar segurando a luz.</p>
+          </article>
+          <article class="chapter">
+            <p class="no">05 — Chantilly</p>
+            <h2>Chantilly,<br /><em>no topo.</em></h2>
+            <p>A nuvem batida na hora desce e pousa sobre o chocolate. A cereja cai por último, coroando a cena.</p>
+          </article>
+          <article class="chapter">
+            <p class="no">06 — O sundae</p>
+            <h2>O sundae<br /><em>completo.</em></h2>
+            <p>A taça de vidro sobe, os morangos se acomodam e a colher dourada entra em cena. Pronto para a mesa.</p>
+            <p class="price">Sundae MELT — <b>R$ 34</b></p>
+            <div class="cta-row">
+              <button class="btn btn-solid" id="ctaOrder" type="button">Pedir o seu</button>
+              <button class="btn btn-ghost" id="ctaReplay" type="button">Rever a montagem</button>
+            </div>
+          </article>
+        </div>
+
+        <nav class="rail" aria-label="Capítulos da montagem">
+          <div class="trackline" aria-hidden="true"></div>
+          <div class="fill" id="railFill" aria-hidden="true"></div>
+          <button class="dot" type="button" data-chapter="0" aria-label="Capítulo 1: baunilha"><i></i></button>
+          <button class="dot" type="button" data-chapter="1" aria-label="Capítulo 2: chocolate"><i></i></button>
+          <button class="dot" type="button" data-chapter="2" aria-label="Capítulo 3: morangos"><i></i></button>
+          <button class="dot" type="button" data-chapter="3" aria-label="Capítulo 4: caramelo"><i></i></button>
+          <button class="dot" type="button" data-chapter="4" aria-label="Capítulo 5: chantilly"><i></i></button>
+          <button class="dot" type="button" data-chapter="5" aria-label="Capítulo 6: o sundae completo"><i></i></button>
+        </nav>
+
+        <div class="scroll-hint" id="scrollHint">Role para montar</div>
+        <div class="progress" aria-hidden="true"><div class="fill" id="progressFill"></div></div>
+      </section>
+    </div>
+
+    <!-- ============ VITRINE ============ -->
+    <section class="vitrine" id="vitrine" aria-label="Vitrine de sabores">
+      <div class="vitrine-head">
+        <p class="no">Luxury Ice Cream</p>
+        <h2>Três finais<br />para o <em>mesmo sundae.</em></h2>
+        <p>Escolha o sabor, ajuste a quantidade e copie o pedido. Cada taça sai montada na ordem que você acabou de rolar.</p>
+      </div>
+
+      <div class="flavors" role="group" aria-label="Escolha o sabor">
+        <button class="flavor" type="button" aria-pressed="true" data-name="Sundae de Chocolate Belga" data-price="34">
+          <span class="photo"><img src="assets/frames/b/069.webp" alt="Sundae MELT completo na taça de vidro, com chantilly, cereja, morangos, caramelo e colher dourada" loading="lazy" /></span>
+          <h3>Chocolate Belga</h3>
+          <p class="notes">O original: cacau belga morno, morangos do dia e caramelo salgado.</p>
+          <span class="row"><span>R$ 34</span><span class="pick">Escolher</span></span>
+        </button>
+
+        <button class="flavor" type="button" aria-pressed="false" data-name="Sundae de Morango Silvestre" data-price="32">
+          <span class="photo"><img src="assets/frames/a/055.webp" alt="Morangos frescos caindo ao redor da bola de baunilha com chocolate escorrendo" loading="lazy" /></span>
+          <h3>Morango Silvestre</h3>
+          <p class="notes">Bola de morango, calda da fruta reduzida e chantilly leve.</p>
+          <span class="row"><span>R$ 32</span><span class="pick">Escolher</span></span>
+        </button>
+
+        <button class="flavor" type="button" aria-pressed="false" data-name="Sundae de Caramelo Salgado" data-price="36">
+          <span class="photo"><img src="assets/frames/a/088.webp" alt="Fitas douradas de caramelo espiralando ao redor da bola de sorvete com chocolate" loading="lazy" /></span>
+          <h3>Caramelo Salgado</h3>
+          <p class="notes">Caramelo em fitas, flor de sal e crocante de castanha.</p>
+          <span class="row"><span>R$ 36</span><span class="pick">Escolher</span></span>
+        </button>
+      </div>
+
+      <div class="order" aria-label="Seu pedido">
+        <div class="what">
+          <span id="orderName">Sundae de Chocolate Belga</span>
+          <small id="orderUnit">R$ 34 por taça</small>
+        </div>
+        <div class="qty" aria-label="Quantidade">
+          <button type="button" id="qtyMinus" aria-label="Diminuir quantidade">−</button>
+          <output id="qtyOut" aria-live="polite">1</output>
+          <button type="button" id="qtyPlus" aria-label="Aumentar quantidade">+</button>
+        </div>
+        <div class="total"><small>Total</small><span id="orderTotal">R$ 34</span></div>
+        <button class="btn btn-solid" type="button" id="copyOrder">Copiar pedido</button>
+        <p class="feedback" id="orderFeedback" aria-live="polite"></p>
+        <p class="feedback" style="color:rgba(51,25,10,.55)">Sabores e valores provisórios, a confirmar.</p>
+      </div>
+
+      <footer>
+        <span><b>MELT</b> &nbsp;Luxury Ice Cream</span>
+        <span>Role de volta para rever a montagem</span>
+      </footer>
+    </section>
+
+    <script>
+      (function(){
+        "use strict";
+        var track = document.getElementById("track");
+        var stage = document.getElementById("stage");
+        var canvas = document.getElementById("scene");
+        var poster = document.getElementById("poster");
+        var ctx = canvas.getContext("2d");
+        var chapters = Array.prototype.slice.call(document.querySelectorAll(".chapter"));
+        var dots = Array.prototype.slice.call(document.querySelectorAll(".dot"));
+        var hint = document.getElementById("scrollHint");
+        var railFill = document.getElementById("railFill");
+        var railCount = document.getElementById("railCount");
+        var progressFill = document.getElementById("progressFill");
+        var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        function clamp(v,a,b){ return Math.min(b, Math.max(a, v)); }
+        function seg(p,a,b){ return clamp((p-a)/(b-a), 0, 1); }
+        function easeInOut(t){ return t<.5 ? 4*t*t*t : 1 - Math.pow(-2*t+2,3)/2; }
+        function lerp(a,b,t){ return a + (b-a)*t; }
+        function pad(n){ return (n<10?"00":n<100?"0":"") + n; }
+
+        /* ---- a cena filmada: 169 quadros de uma tomada contínua ----
+           Cena A (10s): bola, calda escorrendo, morangos caindo, caramelo.
+           Cena B (8,6s): chantilly pousa, cereja, taça sobe, colher. */
+        var FW = 1152, FH = 650;
+        var frames = [];
+        var i;
+        for (i = 1; i <= 100; i++) frames.push({ src: "assets/frames/a/" + pad(i) + ".webp", t: (i - 1) / 10, img: null });
+        for (i = 1; i <= 69; i++)  frames.push({ src: "assets/frames/b/" + pad(i) + ".webp", t: 10 + (i - 1) / 8, img: null });
+        var N = frames.length, DUR = frames[N - 1].t;
+
+        /* rolagem para tempo da cena, com respiro em cada capítulo */
+        var TIME_KEYS = [
+          [0.00, 0.00], [0.09, 0.35], [0.30, 3.10], [0.50, 5.90],
+          [0.66, 9.95], [0.82, 13.10], [1.00, DUR]
+        ];
+        function keyed(keys, p){
+          var k = 0;
+          while (k < keys.length - 2 && p > keys[k + 1][0]) k++;
+          var a = keys[k], b = keys[k + 1];
+          var u = seg(p, a[0], b[0]);
+          return lerp(a[1], b[1], u * 0.55 + easeInOut(u) * 0.45);
+        }
+        var ZOOM_KEYS = [[0,1.07],[.12,1.02],[.30,1.0],[.52,1.035],[.68,1.01],[.85,1.0],[1,1.015]];
+        var PAN_KEYS  = [[0,0],[.80,0],[1,.05]];
+
+        function frameFloatAt(time){
+          if (time <= 0) return 0;
+          if (time >= DUR) return N - 1;
+          var lo = 0, hi = N - 1;
+          while (hi - lo > 1){
+            var mid = (lo + hi) >> 1;
+            if (frames[mid].t <= time) lo = mid; else hi = mid;
+          }
+          var span = frames[hi].t - frames[lo].t;
+          return lo + (span > 0 ? (time - frames[lo].t) / span : 0);
+        }
+        function nearestLoaded(idx){
+          for (var d = 0; d < N; d++){
+            if (idx - d >= 0 && frames[idx - d].img) return frames[idx - d].img;
+            if (idx + d < N && frames[idx + d].img) return frames[idx + d].img;
+          }
+          return null;
+        }
+
+        /* carregamento progressivo: esqueleto da cena, depois refinamento */
+        var loadOrder = [], seen = {};
+        function enqueue(idx){ if (idx >= 0 && idx < N && !seen[idx]){ seen[idx] = 1; loadOrder.push(idx); } }
+        enqueue(0); enqueue(N - 1);
+        [16, 8, 4, 2, 1].forEach(function(step){
+          for (var j = 0; j < N; j += step) enqueue(j);
+        });
+        var cursor = 0, inFlight = 0, current = -1;
+        function pump(){
+          while (inFlight < 6 && cursor < loadOrder.length){
+            (function(idx){
+              inFlight++;
+              var img = new Image();
+              img.onload = img.onerror = function(){
+                inFlight--;
+                if (img.naturalWidth) frames[idx].img = img;
+                if (current >= 0) draw(current);
+                pump();
+              };
+              img.src = frames[idx].src;
+            })(loadOrder[cursor++]);
+          }
+        }
+
+        var W = 0, H = 0, DPR = 1;
+        var off = document.createElement("canvas");
+        var offCtx = off.getContext("2d");
+        function resize(){
+          DPR = Math.min(window.devicePixelRatio || 1, 1.75);
+          W = stage.clientWidth; H = stage.clientHeight;
+          canvas.width = Math.round(W * DPR);
+          canvas.height = Math.round(H * DPR);
+          if (current >= 0) draw(current);
+        }
+
+        function drawFrame(img, p, alpha){
+          var zoom = keyed(ZOOM_KEYS, p);
+          var pan = keyed(PAN_KEYS, p);
+          ctx.globalAlpha = alpha;
+          if (W >= H * 1.05){
+            var s = Math.max(W / FW, H / FH) * zoom;
+            var dw = FW * s, dh = FH * s;
+            ctx.drawImage(img, (W - dw) / 2 + pan * W, (H - dh) / 2, dw, dh);
+          } else {
+            /* retrato: quadro nítido maior, bordas dissolvidas no
+               fundo marrom contínuo (sem faixa, sem emenda) */
+            var fw2 = W * 1.8 * zoom, fh2 = fw2 * FH / FW;
+            var fx = (W - fw2) / 2 + pan * W, fy = H * 0.40 - fh2 / 2;
+            var ow = Math.round(fw2 * DPR), oh = Math.round(fh2 * DPR);
+            if (off.width !== ow || off.height !== oh){ off.width = ow; off.height = oh; }
+            offCtx.clearRect(0, 0, ow, oh);
+            offCtx.globalCompositeOperation = "source-over";
+            offCtx.drawImage(img, 0, 0, ow, oh);
+            offCtx.globalCompositeOperation = "destination-in";
+            var g = offCtx.createLinearGradient(0, 0, 0, oh);
+            g.addColorStop(0, "rgba(0,0,0,0)");
+            g.addColorStop(0.20, "rgba(0,0,0,1)");
+            g.addColorStop(0.80, "rgba(0,0,0,1)");
+            g.addColorStop(1, "rgba(0,0,0,0)");
+            offCtx.fillStyle = g;
+            offCtx.fillRect(0, 0, ow, oh);
+            ctx.drawImage(off, fx, fy, fw2, fh2);
+          }
+          ctx.globalAlpha = 1;
+        }
+
+        function draw(p){
+          if (!W) return;
+          var ff = frameFloatAt(keyed(TIME_KEYS, p));
+          var idx = Math.floor(ff), frac = ff - idx;
+          var imgA = frames[idx].img || nearestLoaded(idx);
+          if (!imgA) return;
+          ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+          if (W >= H * 1.05){
+            ctx.fillStyle = "#3a1d0d";
+          } else {
+            var bg = ctx.createRadialGradient(W / 2, H * 0.40, H * 0.05, W / 2, H * 0.46, H * 0.85);
+            bg.addColorStop(0, "#74401f");
+            bg.addColorStop(0.45, "#4e2812");
+            bg.addColorStop(1, "#2a1408");
+            ctx.fillStyle = bg;
+          }
+          ctx.fillRect(0, 0, W, H);
+          drawFrame(imgA, p, 1);
+          /* interpolação entre quadros vizinhos: câmera lenta sem trancos */
+          if (frac > 0.02 && idx + 1 < N && frames[idx].img && frames[idx + 1].img){
+            drawFrame(frames[idx + 1].img, p, frac);
+          }
+          if (poster) { poster.style.display = "none"; poster = null; }
+        }
+
+        function render(p){
+          draw(p);
+          var active = 0, best = -1;
+          chapters.forEach(function(ch, ci){
+            var center = (ci + .5) / chapters.length;
+            var d = Math.abs(p - center) * chapters.length;
+            var vis = clamp(1 - Math.max(0, d - .36) / .14, 0, 1);
+            if (ci === 0) vis = clamp(1 - Math.max(0, p - .125) / .04, 0, 1);
+            if (ci === chapters.length - 1) vis = clamp(seg(p, .855, .915), 0, 1);
+            var dir = p < center ? 1 : -1;
+            ch.style.opacity = String(vis);
+            ch.style.transform = "translateY(" + dir * (1 - vis) * 26 + "px)";
+            ch.style.pointerEvents = vis > .6 ? "auto" : "none";
+            ch.setAttribute("aria-hidden", vis > .6 ? "false" : "true");
+            if (vis > best) { best = vis; active = ci; }
+          });
+          dots.forEach(function(d, di){ d.classList.toggle("active", di === active); });
+          railCount.textContent = "0" + (active + 1) + " / 06";
+          var railH = dots[dots.length - 1].offsetTop - dots[0].offsetTop;
+          railFill.style.height = String(p * railH) + "px";
+          progressFill.style.width = String(p * 100) + "%";
+          hint.style.opacity = p > .03 ? "0" : "1";
+        }
+
+        var target = 0, ticking = false;
+        function measure(){
+          var rect = track.getBoundingClientRect();
+          var total = track.offsetHeight - window.innerHeight;
+          target = clamp(-rect.top / total, 0, 1);
+          if (!ticking) { ticking = true; requestAnimationFrame(loop); }
+        }
+        function loop(){
+          if (current < 0 || reduced) current = target;
+          else current += (target - current) * .085;
+          if (Math.abs(target - current) < .00035) current = target;
+          render(current);
+          if (current !== target) requestAnimationFrame(loop);
+          else ticking = false;
+        }
+        window.addEventListener("scroll", measure, { passive: true });
+        window.addEventListener("resize", function(){ resize(); measure(); });
+        resize();
+        pump();
+        measure();
+
+        function scrollToChapter(ci){
+          var total = track.offsetHeight - window.innerHeight;
+          var top = track.offsetTop + total * ((ci + .5) / chapters.length);
+          window.scrollTo({ top: top, behavior: reduced ? "auto" : "smooth" });
+        }
+        dots.forEach(function(d){
+          d.addEventListener("click", function(){ scrollToChapter(Number(d.dataset.chapter)); });
+        });
+        function goVitrine(){
+          document.getElementById("vitrine").scrollIntoView({ behavior: reduced ? "auto" : "smooth" });
+        }
+        document.getElementById("ctaOrder").addEventListener("click", goVitrine);
+        document.getElementById("navFlavors").addEventListener("click", goVitrine);
+        document.getElementById("navOrder").addEventListener("click", goVitrine);
+        document.getElementById("ctaReplay").addEventListener("click", function(){ scrollToChapter(0); });
+
+        /* ---------- vitrine / pedido ---------- */
+        var flavors = Array.prototype.slice.call(document.querySelectorAll(".flavor"));
+        var orderName = document.getElementById("orderName");
+        var orderUnit = document.getElementById("orderUnit");
+        var orderTotal = document.getElementById("orderTotal");
+        var qtyOut = document.getElementById("qtyOut");
+        var feedback = document.getElementById("orderFeedback");
+        var selected = flavors[0], qty = 1;
+
+        function money(v){ return "R$ " + v.toLocaleString("pt-BR"); }
+        function refreshOrder(){
+          var price = Number(selected.dataset.price);
+          orderName.textContent = selected.dataset.name;
+          orderUnit.textContent = money(price) + " por taça";
+          qtyOut.textContent = String(qty);
+          orderTotal.textContent = money(price * qty);
+        }
+        flavors.forEach(function(f){
+          f.addEventListener("click", function(){
+            flavors.forEach(function(x){ x.setAttribute("aria-pressed", "false"); });
+            f.setAttribute("aria-pressed", "true");
+            selected = f;
+            feedback.textContent = "";
+            refreshOrder();
+          });
+        });
+        document.getElementById("qtyMinus").addEventListener("click", function(){
+          qty = Math.max(1, qty - 1); refreshOrder();
+        });
+        document.getElementById("qtyPlus").addEventListener("click", function(){
+          qty = Math.min(12, qty + 1); refreshOrder();
+        });
+        document.getElementById("copyOrder").addEventListener("click", function(){
+          var price = Number(selected.dataset.price);
+          var text = "Pedido MELT — " + qty + "× " + selected.dataset.name +
+                     " (" + money(price) + " cada) · Total: " + money(price * qty);
+          function done(){ feedback.textContent = "Pedido copiado: " + text; }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done, function(){
+              feedback.textContent = text;
+            });
+          } else {
+            var ta = document.createElement("textarea");
+            ta.value = text; document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand("copy"); done(); }
+            catch (e) { feedback.textContent = text; }
+            document.body.removeChild(ta);
+          }
+        });
+        refreshOrder();
+      })();
+    </script>
+  </body>
+</html>
